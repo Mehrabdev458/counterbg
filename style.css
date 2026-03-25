@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    height: 100vh;
+    background-image: radial-gradient(ellipse,#385300,#212900);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    all: unset;
+}
+
+.counter{
+    background-color: #7da504;
+    width: 300px;
+    height: 400px;
+    border-radius: 12px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    transition: all 0.4s ease;
+}
+
+.counter__title{
+    opacity: 0.7;
+    margin-top: 30px;
+}
+
+.counter__value{
+    font-size: 100px;
+    margin: 20px 0;
+}
+
+.counter__reset-button{
+    cursor: pointer;
+}
+
+.counter__reset-icon{
+    font-size: 25px;
+    opacity: 0.5;
+}
+
+.counter__buttons{
+    margin-top: auto;
+    display: flex;
+    width: 100%;
+}
+
+.counter__button{
+    flex: 1;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    cursor: pointer;
+    background: #1d2507;
+    padding: 20px;
+}
+
+.counter__button:hover{
+    background-color: #2a330a;
+}
+
+.counter__icon{
+    color: #bdfe00;
+    font-size: 30px;
+}
+
+/* 🔥 DARK MODE WHEN >=5 */
+.dark-bg{
+    background-color: #1d2507;
+    color: white;
+}
